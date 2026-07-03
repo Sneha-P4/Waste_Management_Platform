@@ -1,0 +1,83 @@
+.social-feed-container {
+    padding-bottom: 40px;
+}
+
+.social-title {
+    color: #1d723d;
+    font-weight: 800;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+}
+
+.post-create-card {
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.post-card {
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.post-card:hover {
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    transform: translateY(-3px);
+}
+
+.post-header {
+    border-bottom: 1px solid #f0f0f0;
+    font-weight: 700;
+    color: #2c3e50;
+    padding: 15px 20px;
+}
+
+.like-btn {
+    border-radius: 20px;
+    padding: 5px 15px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.like-btn:hover {
+    transform: scale(1.05);
+}
+
+.comments-section {
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.comment-item {
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+.comment-author {
+    color: #1d723d;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .social-feed-container {
+        padding: 10px;
+    }
+    .post-create-card form .d-flex {
+        flex-direction: column;
+        align-items: stretch !important;
+    }
+    .post-create-card form .form-control[type="file"] {
+        width: 100% !important;
+        margin-bottom: 15px;
+    }
+    .post-create-card form button {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+    .post-card {
+        margin-top: 15px !important;
+    }
+}

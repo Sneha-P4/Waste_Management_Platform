@@ -1,0 +1,40 @@
+.premium-footer {
+    background: linear-gradient(135deg, #0f3f22 0%, #1d723d 100%) !important;
+    color: #fff;
+    padding: 30px 0 15px 0;
+    margin-top: auto; /* Pushes to bottom */
+    box-shadow: 0 -4px 15px rgba(0,0,0,0.1);
+}
+
+.footer-brand {
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background: -webkit-linear-gradient(#a8ff78, #78ffd6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.footer-text {
+    color: rgba(255,255,255,0.8);
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+.footer-link {
+    color: #78ffd6;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #a8ff78;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .premium-footer {
+        padding: 20px 0 10px 0;
+        text-align: center;
+    }
+}

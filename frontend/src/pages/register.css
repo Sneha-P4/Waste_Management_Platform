@@ -1,0 +1,64 @@
+.register-container {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 90vh;
+}
+
+.register-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-width: 400px;
+    margin: 15px;
+}
+
+.register-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.register-title {
+    color: #1d723d;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.register-btn {
+    background: linear-gradient(135deg, #1d723d 0%, #155d30 100%);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 0;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.register-btn:hover {
+    background: linear-gradient(135deg, #155d30 0%, #0f3f22 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(29, 114, 61, 0.3);
+}
+
+.form-select, .form-control {
+    border-radius: 8px;
+    border: 1px solid #e1e5eb;
+    padding: 12px;
+    transition: all 0.3s ease;
+}
+
+.form-select:focus, .form-control:focus {
+    border-color: #1d723d;
+    box-shadow: 0 0 0 0.2rem rgba(29, 114, 61, 0.25);
+}
+
+@media (max-width: 768px) {
+    .register-container {
+        padding: 20px;
+    }
+    .register-card {
+        padding: 20px                                                                                                                  !important;
+        margin: 0;
+    }
+}

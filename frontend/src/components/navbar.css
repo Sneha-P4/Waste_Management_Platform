@@ -1,0 +1,68 @@
+.premium-navbar {
+    background: linear-gradient(135deg, #0f3f22 0%, #1d723d 100%) !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    padding: 1rem 0;
+}
+
+.premium-brand {
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+    background: -webkit-linear-gradient(#a8ff78, #78ffd6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: transform 0.3s ease;
+}
+
+.premium-brand:hover {
+    transform: scale(1.05);
+}
+
+.nav-link-custom {
+    color: rgba(255,255,255,0.85) !important;
+    font-weight: 500;
+    margin: 0 12px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-link-custom:after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background-color: #78ffd6;
+    transition: width 0.3s ease;
+}
+
+.nav-link-custom:hover {
+    color: #fff !important;
+}
+
+.nav-link-custom:hover:after {
+    width: 100%;
+}
+
+.logout-btn {
+    border-radius: 20px;
+    padding: 6px 20px;
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #ff4757;
+    border-color: #ff4757;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 991px) {
+    .nav-link-custom {
+        margin: 10px 0;
+        display: inline-block;
+    }
+    .logout-btn {
+        margin-top: 15px;
+        width: 100%;
+    }
+}

@@ -1,0 +1,149 @@
+.admin-table-container {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.admin-table {
+    vertical-align: middle;
+}
+
+.admin-table thead th {
+    background-color: #f8f9fa;
+    color: #495057;
+    font-weight: 600;
+    border-bottom: 2px solid #e9ecef;
+    padding: 16px;
+    white-space: nowrap;
+}
+
+.admin-table tbody td {
+    padding: 16px;
+    color: #343a40;
+}
+
+.admin-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.admin-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.assign-form-group {
+    display: flex;
+    gap: 8px;
+    min-width: 200px;
+}
+
+.assign-btn {
+    border-radius: 8px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Tab Styling */
+.nav-tabs {
+    border-bottom: 2px solid #e9ecef;
+    gap: 10px;
+}
+
+.nav-tabs .nav-link {
+    border: none;
+    color: #6c757d;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 8px 8px 0 0;
+    transition: all 0.2s;
+}
+
+.nav-tabs .nav-link.active {
+    color: #28a745;
+    background: none;
+    border-bottom: 3px solid #28a745;
+}
+
+@media (max-width: 991px) {
+    .admin-table-container {
+        padding: 12px;
+        background: transparent;
+        box-shadow: none;
+    }
+    
+    /* Force transformation */
+    
+    .admin-table {
+        border-collapse: separate;
+        border-spacing: 0 15px;
+        background: transparent;
+    }
+
+    .admin-table thead {
+        display: none;
+    }
+
+    .admin-table tbody, .admin-table tr, .admin-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .admin-table tr {
+        margin-bottom: 25px;
+        border: none;
+        border-radius: 16px;
+        padding: 20px;
+        background: #fff;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    }
+
+    .admin-table td {
+        text-align: right;
+        padding: 12px 0;
+        border-bottom: 1px solid #f0f2f5;
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 45px;
+    }
+
+    .admin-table td:last-child {
+        border-bottom: none;
+        padding-top: 20px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .admin-table td::before {
+        content: attr(data-label);
+        font-weight: 800;
+        color: #95a5a6;
+        text-transform: uppercase;
+        font-size: 0.65rem;
+        letter-spacing: 1px;
+    }
+
+    .assign-form-group {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .assign-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .nav-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 5px;
+    }
+    .nav-tabs .nav-link {
+        white-space: nowrap;
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+}

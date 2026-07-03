@@ -1,0 +1,88 @@
+.dashboard-user-card {
+    border: none;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+.report-item-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    height: 100%;
+}
+
+.report-img {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.report-item-card:hover .report-img {
+    transform: scale(1.08);
+}
+
+.badge-status {
+    padding: 8px 14px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 0.8px;
+}
+
+@media (max-width: 991px) {
+    .dashboard-user-card {
+        margin-bottom: 30px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .dashboard-user-card {
+        padding: 20px !important;
+        border-radius: 12px;
+    }
+    
+    .report-img {
+        height: 200px;
+    }
+
+    h4 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .dashboard-user-card {
+        padding: 15px !important;
+        margin-bottom: 25px;
+    }
+
+    .report-img {
+        height: 180px;
+    }
+
+    .card-title {
+        font-size: 1.1rem;
+        font-weight: 700;
+    }
+    
+    .card-text {
+        font-size: 0.85rem;
+        color: #636e72;
+    }
+    
+    .badge-status {
+        width: 100%;
+        text-align: center;
+        display: block;
+    }
+}
